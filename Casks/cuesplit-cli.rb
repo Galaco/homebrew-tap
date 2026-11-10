@@ -1,7 +1,7 @@
 # Generated from Distribution/homebrew-tap/Casks/cuesplit-cli.rb in the CueSplit repository on each release; edit it there.
 cask "cuesplit-cli" do
-  version "1.1.0"
-  sha256 "177d46f1c184d1bccbca9227fcd7e8834333dcb2b82e1567d16e05cf070eb319"
+  version "1.1.1"
+  sha256 "309bbfb9b672b661c74ed97d7e4710b0f1d85d45f9c0b55a5f946f916d8267c1"
 
   url "https://github.com/Galaco/cuesplit-app/releases/download/v#{version}/cuesplit-#{version}-macos.zip"
   name "cuesplit"
