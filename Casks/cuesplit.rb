@@ -1,7 +1,7 @@
 # Generated from Distribution/homebrew-tap/Casks/cuesplit.rb in the CueSplit repository on each release; edit it there.
 cask "cuesplit" do
-  version "1.2.0"
-  sha256 "1f52f800ad0c4fa0ed9d09c7df13047e998bac1ffa9bfee8650721776faba5dd"
+  version "1.3.0"
+  sha256 "88fd1d88b283909a14d3f92ae6546b65da23d5463826150fd68b8b4a5e14bacd"
 
   url "https://github.com/Galaco/cuesplit-app/releases/download/v#{version}/CueSplit-#{version}.dmg"
   name "CueSplit"
@@ -14,6 +14,9 @@ cask "cuesplit" do
   end
 
   depends_on macos: :sonoma
+
+  # The app updates itself with Sparkle, but copies from before it could still rely on brew upgrade, which skips
+  # casks marked auto_updates. Add auto_updates true once few of those are left.
 
   app "CueSplit.app"
 
