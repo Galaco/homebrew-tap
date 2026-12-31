@@ -3,10 +3,10 @@ cask "substantial" do
   version "1.2.0"
   sha256 "bb25ebd7440c3970c5ed18146b354165aee0193b49d5a3dd0abdb1a216d28879"
 
-  url "https://github.com/Galaco/SubStantial-app/releases/download/v#{version}/SubStantial-#{version}.dmg"
+  url "https://github.com/Galaco/SubStantial/releases/download/v#{version}/SubStantial-#{version}.dmg"
   name "SubStantial"
   desc "Translate whole folders of subtitles with a language model"
-  homepage "https://github.com/Galaco/SubStantial-app"
+  homepage "https://github.com/Galaco/SubStantial"
 
   livecheck do
     url :url

@@ -3,10 +3,10 @@ cask "substantial-cli" do
   version "1.2.0"
   sha256 "68c47577852007042de4f848554ebc3a14154c09819ef01afc84db72089966be"
 
-  url "https://github.com/Galaco/SubStantial-app/releases/download/v#{version}/substantial-#{version}-macos.zip"
+  url "https://github.com/Galaco/SubStantial/releases/download/v#{version}/substantial-#{version}-macos.zip"
   name "substantial"
   desc "Command-line tool to translate subtitles with a language model"
-  homepage "https://github.com/Galaco/SubStantial-app"
+  homepage "https://github.com/Galaco/SubStantial"
 
   livecheck do
     url :url
