@@ -3,10 +3,10 @@ cask "cuesplit-cli" do
   version "1.3.0"
   sha256 "836aabf508db9d39672c68816c323432ccb39d6d6d467928299f7e5bd5129505"
 
-  url "https://github.com/Galaco/cuesplit-app/releases/download/v#{version}/cuesplit-#{version}-macos.zip"
+  url "https://github.com/Galaco/CueSplit/releases/download/v#{version}/cuesplit-#{version}-macos.zip"
   name "cuesplit"
   desc "Command-line tool to split cue sheet images into tagged tracks"
-  homepage "https://github.com/Galaco/cuesplit-app"
+  homepage "https://github.com/Galaco/CueSplit"
 
   livecheck do
     url :url

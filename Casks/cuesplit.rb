@@ -3,10 +3,10 @@ cask "cuesplit" do
   version "1.3.0"
   sha256 "88fd1d88b283909a14d3f92ae6546b65da23d5463826150fd68b8b4a5e14bacd"
 
-  url "https://github.com/Galaco/cuesplit-app/releases/download/v#{version}/CueSplit-#{version}.dmg"
+  url "https://github.com/Galaco/CueSplit/releases/download/v#{version}/CueSplit-#{version}.dmg"
   name "CueSplit"
   desc "Split cue sheet images into tagged FLAC, Apple Lossless or AAC tracks"
-  homepage "https://github.com/Galaco/cuesplit-app"
+  homepage "https://github.com/Galaco/CueSplit"
 
   livecheck do
     url :url
